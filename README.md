@@ -1,6 +1,8 @@
 # Rust VS Code Test Explorer
 Rust Test Explorer for VS Code that enables viewing and running your Rust tests from the VS Code Sidebar. 
 
+SSomething to commit
+
 **This is a fork of the original. This version navigates to the test location if you click on the test.**
 
 ## Install
